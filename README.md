@@ -1,6 +1,6 @@
 # ♻️ Recycle AI: AI-Powered Waste Classification & Smart Recycling Management System
 
-[Course: CSE 4104](https://github.com/) ![Course](https://img.shields.io/badge/Course-CSE%204104%20(Software%20Development%20III)-blue?style=flat-square) [Team: CSE4104-7G-T01](https://github.com/) ![Team](https://img.shields.io/badge/Team-CSE4104--[Section]--T[Number]-purple?style=flat-square) ![Status](https://img.shields.io/badge/Status-Initial%20Proposal-orange?style=flat-square)
+![Course](https://img.shields.io/badge/Course-CSE%204104%20(Software%20Development%20III)-blue?style=flat-square) ![Team](https://img.shields.io/badge/Team-CSE4104--7G--T01-purple?style=flat-square) ![Status](https://img.shields.io/badge/Status-Initial%20Proposal-orange?style=flat-square)
 
 **Recycle AI** is an AI-powered waste classification and smart recycling management platform designed to simplify waste segregation and encourage sustainable waste management practices. By combining AI-based image recognition, intelligent recycling recommendations, and waste collection management, the platform aims to help individuals identify waste materials, understand proper disposal methods, and connect with suitable recycling facilities.
 
