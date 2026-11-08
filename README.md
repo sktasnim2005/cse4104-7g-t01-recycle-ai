@@ -8,7 +8,7 @@
 
 ## 👥 Team Details
 
-| **Role** | **Name** | **Student ID** | **GitHub / Contact** |
+| **Role** | **Name** | **Student ID** | **GitHub** |
 |---|---|---|---|
 | **Team Leader & Backend Developer** | SK. Tasnim Ur Rahman | `[11230321460]` | [SK. Tasnim Ur Rahman](https://github.com/sktasnim2005) |
 | **Frontend Developer** | Redowan Hasan Akash | `[11230321475]` | [Redowan Hasan Akash](https://github.com/rhakash008) |
