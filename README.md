@@ -132,6 +132,20 @@ recycle-ai/
 
 ---
 
+## Branches
+
+| **Branch** | **Purpose** |
+| :--- | :--- |
+| `main` | Stable, submission-ready code |
+| `development` | Merged work in progress |
+| `frontend` | UI work |
+| `backend` | Core systems infrastructure including API and database work |
+| `ai-integration` | Gemini and GitHub API work |
+
+Every member pushes to GitHub every week with clear commit messages, using separate branches.
+
+---
+
 ## 📅 Initial Development Roadmap
 
 - [x] Week 01 — Team Formation & Initial Project Idea Selection
