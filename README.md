@@ -8,11 +8,11 @@
 
 ## 👥 Team Details
 
-| **Role** | **Name** | **Student ID** | **GitHub** |
+| **No.** | **Name** | **Student ID** | **Role** | **GitHub** |
 |---|---|---|---|
-| **Team Leader & Backend Developer** | SK. Tasnim Ur Rahman | `[11230321460]` | [SK. Tasnim Ur Rahman](https://github.com/sktasnim2005) |
-| **Frontend Developer** | Redowan Hasan Akash | `[11230321475]` | [Redowan Hasan Akash](https://github.com/rhakash008) |
-| **AI & Database Developer** | Mehrin Mim | `[11230321450]` | [Mehrin Mim](https://github.com/mehrinmim) |
+|1| SK. Tasnim Ur Rahman | 11230321460 | **Team Leader & Backend Developer** | [SK. Tasnim Ur Rahman](https://github.com/sktasnim2005) |
+|2| Redowan Hasan Akash | 11230321475 | **Frontend Developer** | [Redowan Hasan Akash](https://github.com/rhakash008) |
+|3| Mehrin Mim | 11230321450 | **AI & Database Developer** | [Mehrin Mim](https://github.com/mehrinmim) |
 
 *Note: These are the proposed initial roles and responsibilities. They may be adjusted during development.*
 
