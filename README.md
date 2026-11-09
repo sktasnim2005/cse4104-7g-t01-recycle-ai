@@ -135,7 +135,7 @@ recycle-ai/
 ## Branches
 
 | **Branch** | **Purpose** |
-| :--- | :--- |
+| --- | --- |
 | `main` | Stable, submission-ready code |
 | `development` | Merged work in progress |
 | `frontend` | UI work |
