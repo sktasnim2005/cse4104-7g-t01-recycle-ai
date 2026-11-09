@@ -135,7 +135,7 @@ recycle-ai/
 ## 📅 Initial Development Roadmap
 
 - [x] Week 01 — Team Formation & Initial Project Idea Selection
-- [ ] Week 02 — Project Proposal & Requirement Analysis
+- [x] Week 02 — Project Proposal Submission
 - [ ] System Architecture & Database Design
 - [ ] UI/UX Design
 - [ ] Frontend Development
