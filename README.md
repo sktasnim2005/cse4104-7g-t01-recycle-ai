@@ -105,26 +105,29 @@ The objective is to create a unified platform that connects AI-powered waste ide
 ```text
 recycle-ai/
 │
-├── client/                     # React.js frontend application
-│   ├── public/
-│   └── src/
-│       ├── components/          # Reusable UI components
-│       ├── pages/               # Application pages
-│       ├── services/             # API communication
-│       ├── hooks/                # Custom React hooks
-│       └── assets/               # Images and static resources
+├── frontend/
+│   └── README.md
 │
-├── server/                     # Node.js & Express.js backend API
-│   ├── controllers/              # Request handling
-│   ├── routes/                   # API routes
-│   ├── middleware/               # Authentication and validation
-│   ├── services/                 # AI and business logic
-│   ├── config/                   # Database and API configuration
-│   └── server.js
+├── backend/
+│   └── README.md
 │
-├── database/                   # PostgreSQL schemas and migrations
+├── database/
+│   ├── README.md
+│   └── schema.sql
 │
-├── docs/                       # Course submissions and documentation
+├── documentation/
+│   ├── SRS/
+│   │   └── README.md
+│   └── System-Design/
+│       ├── README.md
+│       └── CSE4104-7G-T01_SystemDesign.pdf
+│
+├── diagrams/
+│   ├── system-architecture.png
+│   ├── er-diagram.png
+│   ├── use-case-diagram.png
+│   ├── activity-diagram.png
+│   └── ai-integration-workflow.png
 │
 ├── .gitignore
 └── README.md
