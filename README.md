@@ -155,8 +155,9 @@ Every member pushes to GitHub every week with clear commit messages, using separ
 - [x] Week 02 — Project Proposal Submission
 - [x] Week 03 — Software Requirements Specification(SRS)
 - [x] Week 04 — System Design & Software Architecture
-- [ ] UI/UX Design
-- [ ] Frontend Development
+- [x] Week 05 Assignment — UI/UX Design and Development Planning
+- [x] Week 06 Assignment — Backend Development & Database Implementation
+- [ ] Week 07 Assignment — Frontend Development & Backend Integration
 - [ ] Backend API Development
 - [ ] AI Image Classification Integration
 - [ ] Gemini API Integration
